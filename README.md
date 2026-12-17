@@ -1,4 +1,4 @@
-# Python para Leigos
+# Python para Novatos
 > Este repositório é um guia simples para o aprendizado da linguagem Python, lógica de programação e boas práticas de desenvolvimento.
 
 ## 🗺️ Trilha de Estudos Recomendada
